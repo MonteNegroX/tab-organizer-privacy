@@ -16,24 +16,34 @@ a{color:light-dark(#4a3cc4,#b3aaff)}hr{border:0;border-top:1px solid light-dark(
 <main>
 <h1>Tab Organizer: privacy policy</h1>
 <p class="date">29 December 2026 · <a href="#ru" hreflang="ru">По-русски</a></p>
-<p>Tab Organizer is a browser extension that sorts tabs into groups with an AI model. Its developer runs no server for it and receives none of your data. There are no ads and no analytics.</p>
+<p>Tab Organizer is a browser extension that sorts tabs into groups with an AI model. Its developer, MonteNegroX, runs no server for it and receives none of your data. There are no ads and no analytics.</p>
 
 <h2>What data is used, and what for</h2>
 <ul>
 <li><b>Titles and addresses of the tabs in a window, and the names of its tab groups.</b> They are read when you ask for groups, to suggest groups and to create them. The part of an address after “?” or “#” is never given to a model. Incognito windows are not accessible to the extension.</li>
 <li><b>The number of tabs in a window.</b> It is counted on your computer to show a “+” on the icon when many tabs have piled up. You can turn this off in the settings.</li>
 <li><b>Your settings</b>, and, if you connect a model, its server address, your API key and the instruction you type.</li>
+<li><b>The language of your browser</b>, so that groups get names in it.</li>
 </ul>
 
 <h2>With the built-in model, nothing about your tabs leaves your computer</h2>
 <p>This model is what you get after the installation. The extension downloads its files once from Hugging Face. As with any download, Hugging Face sees your IP address; it gets nothing about your tabs. See the <a href="https://huggingface.co/privacy">privacy policy of Hugging Face</a>. Gemini Nano, which is part of Chrome, works on your computer, too.</p>
 
 <h2>With a model that you connect yourself</h2>
-<p>If you choose another model in the settings and connect it, then each time you ask for groups the extension sends it the titles and addresses of the tabs in the window that are to be sorted (without pinned tabs), the names of the groups with titles of tabs in them, and your instruction. With an API key, the key is sent, too. This goes straight to the server you have chosen and to nobody else:</p>
+<p>If you choose another model in the settings and connect it, then each time you ask for groups the extension sends it:</p>
 <ul>
-<li>Ollama, LM Studio, llama.cpp or another server at the address you enter, on your computer or elsewhere;</li>
-<li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://policies.google.com/privacy">Google (Gemini API)</a> or <a href="https://openrouter.ai/privacy">OpenRouter</a>. OpenRouter passes the request on to the maker of the model you choose. Their own policies apply to what they receive.</li>
+<li>the titles and addresses of the tabs in the window that are to be sorted (without pinned tabs);</li>
+<li>the names of the groups, with titles of tabs in them;</li>
+<li>your instruction, and the language in which groups are to be named;</li>
+<li>if you ask for other groups, also the earlier suggestions: names of groups and titles of tabs.</li>
 </ul>
+<p>If you have entered an API key, it is sent to the same server with every request, to show that the request is yours. That includes the requests for the list of models, which the extension makes when you connect the model and when you open the settings. Neither those requests nor the “Check” button, which uses made-up tabs, send anything about your tabs.</p>
+<p>All this goes straight to the server you have chosen:</p>
+<ul>
+<li>Ollama, LM Studio, llama.cpp or another server at the address you enter, on your computer or elsewhere. If you choose a cloud model in Ollama, Ollama passes the request on to its own servers (Ollama Cloud), see the <a href="https://ollama.com/privacy">privacy policy of Ollama</a>;</li>
+<li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://policies.google.com/privacy">Google (Gemini API)</a> or <a href="https://openrouter.ai/privacy">OpenRouter</a>. OpenRouter passes the request on to a company that runs the model you choose.</li>
+</ul>
+<p>The extension sends your data to nobody else. The policies of these services apply to what they receive.</p>
 <p>The settings and the extension’s window name the recipient before anything is sent. Data goes over the internet only encrypted (HTTPS). Unencrypted connections are possible only to servers on your computer or in your own network.</p>
 
 <h2>Where data is kept, and how to delete it</h2>
@@ -56,24 +66,34 @@ a{color:light-dark(#4a3cc4,#b3aaff)}hr{border:0;border-top:1px solid light-dark(
 <main id="ru" lang="ru">
 <h1>Группировка вкладок с помощью ИИ: политика конфиденциальности</h1>
 <p class="date">29 декабря 2026 г.</p>
-<p>Расширение раскладывает вкладки браузера по группам с помощью ИИ-модели. У разработчика нет своего сервера для него, и никаких ваших данных он не получает. Рекламы и аналитики нет.</p>
+<p>Расширение раскладывает вкладки браузера по группам с помощью ИИ-модели. У разработчика, MonteNegroX, нет своего сервера для него, и никаких ваших данных он не получает. Рекламы и аналитики нет.</p>
 
 <h2>Какие данные используются и зачем</h2>
 <ul>
 <li><b>Названия и адреса вкладок окна и имена его групп.</b> Они читаются, когда вы запускаете группировку, чтобы предложить и создать группы. Часть адреса после «?» или «#» модели не передаётся никогда. К окнам в режиме инкогнито у расширения нет доступа.</li>
 <li><b>Количество вкладок в окне.</b> Оно подсчитывается на вашем компьютере, чтобы показать на значке «+», когда вкладок накопилось много. Это можно отключить в настройках.</li>
 <li><b>Ваши настройки</b>, а если вы подключаете модель, то и адрес её сервера, API-ключ и указание, которое вы ввели.</li>
+<li><b>Язык браузера</b>, чтобы названия групп были на нём.</li>
 </ul>
 
 <h2>Со встроенной моделью данные вкладок не покидают компьютер</h2>
 <p>Эта модель работает сразу после установки. Её файлы расширение один раз скачивает с Hugging Face. Как при любой загрузке, Hugging Face видит ваш IP-адрес, но ничего не узнаёт о вкладках. См. <a href="https://huggingface.co/privacy">политику Hugging Face</a>. Gemini Nano, встроенная в Chrome, тоже работает на вашем компьютере.</p>
 
 <h2>С моделью, которую вы подключили сами</h2>
-<p>Если вы выбрали в настройках другую модель и подключили её, то при каждом запуске группировки расширение отправляет ей названия и адреса вкладок окна, которые нужно разложить (без закреплённых), имена групп с названиями вкладок в них и ваше указание. При работе по API-ключу отправляется и ключ. Данные идут напрямую на выбранный вами сервер и никуда больше:</p>
+<p>Если вы выбрали в настройках другую модель и подключили её, то при каждом запуске группировки расширение отправляет ей:</p>
 <ul>
-<li>Ollama, LM Studio, llama.cpp или другой сервер по адресу, который вы ввели, на вашем компьютере или вне его;</li>
-<li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://policies.google.com/privacy">Google (Gemini API)</a> или <a href="https://openrouter.ai/privacy">OpenRouter</a>. OpenRouter передаёт запрос владельцу выбранной вами модели. К полученным данным применяются их собственные правила.</li>
+<li>названия и адреса вкладок окна, которые нужно разложить (без закреплённых);</li>
+<li>имена групп с названиями вкладок в них;</li>
+<li>ваше указание и язык, на котором нужно назвать группы;</li>
+<li>если вы просите предложить другие группы, то и прошлые варианты: названия групп и вкладок.</li>
 </ul>
+<p>Если вы ввели API-ключ, он отправляется на тот же сервер с каждым запросом, чтобы подтвердить, что запрос ваш. Это относится и к запросам списка моделей: расширение делает их, когда вы подключаете модель и когда открываете настройки. Ни эти запросы, ни кнопка «Проверить», которая использует вымышленные вкладки, ничего о ваших вкладках не передают.</p>
+<p>Всё это идёт напрямую на выбранный вами сервер:</p>
+<ul>
+<li>Ollama, LM Studio, llama.cpp или другой сервер по адресу, который вы ввели, на вашем компьютере или вне его. Если вы выбрали в Ollama облачную модель, Ollama передаёт запрос на свои серверы (Ollama Cloud), см. <a href="https://ollama.com/privacy">политику Ollama</a>;</li>
+<li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://policies.google.com/privacy">Google (Gemini API)</a> или <a href="https://openrouter.ai/privacy">OpenRouter</a>. OpenRouter передаёт запрос компании, у которой работает выбранная вами модель.</li>
+</ul>
+<p>Больше никому расширение ваши данные не отправляет. К полученным данным применяются правила этих сервисов.</p>
 <p>Получатель назван в настройках и в окошке расширения до отправки. Через интернет данные передаются только в зашифрованном виде (HTTPS). Без шифрования можно подключиться только к серверу на вашем компьютере или в вашей сети.</p>
 
 <h2>Где хранятся данные и как их удалить</h2>
