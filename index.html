@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Tab Organizer: privacy policy</title>
+<style>
+:root{color-scheme:light dark}
+body{background:light-dark(#fff,#17171c);color:light-dark(#1f1f1f,#e6e6ea);font:17px/1.6 system-ui,sans-serif;margin:0 auto;max-width:44rem;padding:2.5rem 1.25rem 5rem}
+h1{font-size:2.1rem;line-height:1.15;margin:0 0 .5rem}h2{font-size:1.25rem;margin:2.2rem 0 .4rem}
+a{color:light-dark(#4a3cc4,#b3aaff)}hr{border:0;border-top:1px solid light-dark(#d9d9e0,#3a3a44);margin:4rem 0}
+.date{color:light-dark(#5c5c66,#a5a5b0);margin:0 0 1.5rem}li{margin:.35rem 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Tab Organizer: privacy policy</h1>
+<p class="date">29 December 2026 · <a href="#ru" hreflang="ru">По-русски</a></p>
+<p>Tab Organizer is a browser extension that sorts tabs into groups with an AI model. Its developer runs no server for it and receives none of your data. There are no ads and no analytics.</p>
+
+<h2>What data is used, and what for</h2>
+<ul>
+<li><b>Titles and addresses of the tabs in a window, and the names of its tab groups.</b> They are read when you ask for groups, to suggest groups and to create them. The part of an address after “?” or “#” is never given to a model. Incognito windows are not accessible to the extension.</li>
+<li><b>The number of tabs in a window.</b> It is counted on your computer to show a “+” on the icon when many tabs have piled up. You can turn this off in the settings.</li>
+<li><b>Your settings</b>, and, if you connect a model, its server address, your API key and the instruction you type.</li>
+</ul>
+
+<h2>With the built-in model, nothing about your tabs leaves your computer</h2>
+<p>This model is what you get after the installation. The extension downloads its files once from Hugging Face. As with any download, Hugging Face sees your IP address; it gets nothing about your tabs. See the <a href="https://huggingface.co/privacy">privacy policy of Hugging Face</a>. Gemini Nano, which is part of Chrome, works on your computer, too.</p>
+
+<h2>With a model that you connect yourself</h2>
+<p>If you choose another model in the settings and connect it, then each time you ask for groups the extension sends it the titles and addresses of the tabs in the window that are to be sorted (without pinned tabs), the names of the groups with titles of tabs in them, and your instruction. With an API key, the key is sent, too. This goes straight to the server you have chosen and to nobody else:</p>
+<ul>
+<li>Ollama, LM Studio, llama.cpp or another server at the address you enter, on your computer or elsewhere;</li>
+<li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://policies.google.com/privacy">Google (Gemini API)</a> or <a href="https://openrouter.ai/privacy">OpenRouter</a>. OpenRouter passes the request on to the maker of the model you choose. Their own policies apply to what they receive.</li>
+</ul>
+<p>The settings and the extension’s window name the recipient before anything is sent. Data goes over the internet only encrypted (HTTPS). Unencrypted connections are possible only to servers on your computer or in your own network.</p>
+
+<h2>Where data is kept, and how to delete it</h2>
+<ul>
+<li>Settings are kept in your browser profile and are not synced. API keys are encrypted there.</li>
+<li>Suggestions, and what is needed to undo them, are kept in the browser’s memory until you close it.</li>
+<li>Removing the extension deletes all of this, with the downloaded model.</li>
+</ul>
+
+<h2>What does not happen</h2>
+<p>Your data is not sold, not used for advertising or to judge creditworthiness, not used for anything but grouping tabs, and not read by the developer.</p>
+<p>The use of information received from Google APIs will adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Changes and questions</h2>
+<p>If the extension starts to handle data in another way, this page will be updated first. For questions, write to the contact address on the extension’s page in the Chrome Web Store.</p>
+</main>
+
+<hr>
+
+<main id="ru" lang="ru">
+<h1>Группировка вкладок с помощью ИИ: политика конфиденциальности</h1>
+<p class="date">29 декабря 2026 г.</p>
+<p>Расширение раскладывает вкладки браузера по группам с помощью ИИ-модели. У разработчика нет своего сервера для него, и никаких ваших данных он не получает. Рекламы и аналитики нет.</p>
+
+<h2>Какие данные используются и зачем</h2>
+<ul>
+<li><b>Названия и адреса вкладок окна и имена его групп.</b> Они читаются, когда вы запускаете группировку, чтобы предложить и создать группы. Часть адреса после «?» или «#» модели не передаётся никогда. К окнам в режиме инкогнито у расширения нет доступа.</li>
+<li><b>Количество вкладок в окне.</b> Оно подсчитывается на вашем компьютере, чтобы показать на значке «+», когда вкладок накопилось много. Это можно отключить в настройках.</li>
+<li><b>Ваши настройки</b>, а если вы подключаете модель, то и адрес её сервера, API-ключ и указание, которое вы ввели.</li>
+</ul>
+
+<h2>Со встроенной моделью данные вкладок не покидают компьютер</h2>
+<p>Эта модель работает сразу после установки. Её файлы расширение один раз скачивает с Hugging Face. Как при любой загрузке, Hugging Face видит ваш IP-адрес, но ничего не узнаёт о вкладках. См. <a href="https://huggingface.co/privacy">политику Hugging Face</a>. Gemini Nano, встроенная в Chrome, тоже работает на вашем компьютере.</p>
+
+<h2>С моделью, которую вы подключили сами</h2>
+<p>Если вы выбрали в настройках другую модель и подключили её, то при каждом запуске группировки расширение отправляет ей названия и адреса вкладок окна, которые нужно разложить (без закреплённых), имена групп с названиями вкладок в них и ваше указание. При работе по API-ключу отправляется и ключ. Данные идут напрямую на выбранный вами сервер и никуда больше:</p>
+<ul>
+<li>Ollama, LM Studio, llama.cpp или другой сервер по адресу, который вы ввели, на вашем компьютере или вне его;</li>
+<li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://policies.google.com/privacy">Google (Gemini API)</a> или <a href="https://openrouter.ai/privacy">OpenRouter</a>. OpenRouter передаёт запрос владельцу выбранной вами модели. К полученным данным применяются их собственные правила.</li>
+</ul>
+<p>Получатель назван в настройках и в окошке расширения до отправки. Через интернет данные передаются только в зашифрованном виде (HTTPS). Без шифрования можно подключиться только к серверу на вашем компьютере или в вашей сети.</p>
+
+<h2>Где хранятся данные и как их удалить</h2>
+<ul>
+<li>Настройки хранятся в профиле браузера и не синхронизируются. API-ключи там зашифрованы.</li>
+<li>Предложенные группы и данные для отмены хранятся в памяти браузера, пока вы его не закроете.</li>
+<li>При удалении расширения всё это удаляется вместе со скачанной моделью.</li>
+</ul>
+
+<h2>Чего не происходит</h2>
+<p>Ваши данные не продаются, не используются для рекламы, оценки кредитоспособности и вообще ни для чего, кроме группировки вкладок. Разработчик их не видит.</p>
+<p>Использование информации, полученной через API Google, соответствует <a href="https://developer.chrome.com/docs/webstore/program-policies/">правилам Chrome Web Store в отношении данных пользователей</a>, включая требования об ограниченном использовании (Limited Use).</p>
+
+<h2>Изменения и вопросы</h2>
+<p>Если расширение начнёт обращаться с данными иначе, сначала изменится эта страница. С вопросами пишите на контактный адрес, указанный на странице расширения в Chrome Web Store.</p>
+</main>
+</body>
+</html>
