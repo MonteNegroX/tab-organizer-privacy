@@ -15,12 +15,13 @@ a{color:light-dark(#4a3cc4,#b3aaff)}hr{border:0;border-top:1px solid light-dark(
 <body>
 <main>
 <h1>Tab Organizer: privacy policy</h1>
-<p class="date">29 December 2026 · <a href="#ru" hreflang="ru">По-русски</a></p>
+<p class="date">30 December 2026 · <a href="#ru" hreflang="ru">По-русски</a></p>
 <p>Tab Organizer is a browser extension that sorts tabs into groups with an AI model. Its developer, MonteNegroX, runs no server for it and receives none of your data. There are no ads and no analytics.</p>
 
 <h2>What data is used, and what for</h2>
 <ul>
-<li><b>Titles and addresses of the tabs in a window, and the names of its tab groups.</b> They are read when you ask for groups, to suggest groups and to create them. The part of an address after “?” or “#” is never given to a model. Incognito windows are not accessible to the extension.</li>
+<li><b>Titles and addresses of the tabs in a window, and the names of its tab groups.</b> They are read when you ask for groups, to suggest groups and to create them. Whenever you open the extension’s window, whole addresses are also compared on your computer to find duplicate tabs; no model takes part in that. The part of an address after “?” or “#” is never given to a model. Incognito windows are not accessible to the extension.</li>
+<li><b>The names of tab groups and the titles and addresses of the tabs in them, in all windows, only if you turn on “Remember closed groups (experiment)” in the settings.</b> It is off by default. While it is on, the extension writes them down whenever groups are open, not only when you ask for groups, to tell you later which tabs suit a group that you have closed. The part of an address after “?” or “#” is not written down.</li>
 <li><b>The number of tabs in a window.</b> It is counted on your computer to show a “+” on the icon when many tabs have piled up. You can turn this off in the settings.</li>
 <li><b>Your settings</b>, and, if you connect a model, its server address, your API key and the instruction you type.</li>
 <li><b>The language of your browser</b>, so that groups get names in it.</li>
@@ -34,6 +35,7 @@ a{color:light-dark(#4a3cc4,#b3aaff)}hr{border:0;border-top:1px solid light-dark(
 <ul>
 <li>the titles and addresses of the tabs in the window that are to be sorted (without pinned tabs);</li>
 <li>the names of the groups, with titles of tabs in them;</li>
+<li>if you have turned on “Remember closed groups”, also the names of remembered closed groups, with titles of tabs in them;</li>
 <li>your instruction, and the language in which groups are to be named;</li>
 <li>if you ask for other groups, also the earlier suggestions: names of groups and titles of tabs.</li>
 </ul>
@@ -49,12 +51,13 @@ a{color:light-dark(#4a3cc4,#b3aaff)}hr{border:0;border-top:1px solid light-dark(
 <h2>Where data is kept, and how to delete it</h2>
 <ul>
 <li>Settings are kept in your browser profile and are not synced. API keys are encrypted there.</li>
-<li>Suggestions, and what is needed to undo them, are kept in the browser’s memory until you close it.</li>
+<li>Remembered groups are kept in your browser profile, also after you close the browser, and are not synced. They are not encrypted by the extension. Up to 50 closed groups are kept, with up to 20 tabs each. A group that you delete in Chrome stays among them, because the extension cannot tell it from a closed one. Turning “Remember closed groups” off deletes them all; the cross next to a suggestion for a closed group deletes that group.</li>
+<li>Suggestions, and what is needed to undo them, including the whole addresses of duplicate tabs that you have closed with the extension, are kept in the browser’s memory until you close it.</li>
 <li>Removing the extension deletes all of this, with the downloaded model.</li>
 </ul>
 
 <h2>What does not happen</h2>
-<p>Your data is not sold, not used for advertising or to judge creditworthiness, not used for anything but grouping tabs, and not read by the developer.</p>
+<p>Your data is not sold, not used for advertising or to judge creditworthiness, not used for anything but grouping tabs and finding duplicates among them, and not read by the developer.</p>
 <p>The use of information received from Google APIs will adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
 
 <h2>Changes and questions</h2>
@@ -65,12 +68,13 @@ a{color:light-dark(#4a3cc4,#b3aaff)}hr{border:0;border-top:1px solid light-dark(
 
 <main id="ru" lang="ru">
 <h1>Группировка вкладок с помощью ИИ: политика конфиденциальности</h1>
-<p class="date">29 декабря 2026 г.</p>
+<p class="date">30 декабря 2026 г.</p>
 <p>Расширение раскладывает вкладки браузера по группам с помощью ИИ-модели. У разработчика, MonteNegroX, нет своего сервера для него, и никаких ваших данных он не получает. Рекламы и аналитики нет.</p>
 
 <h2>Какие данные используются и зачем</h2>
 <ul>
-<li><b>Названия и адреса вкладок окна и имена его групп.</b> Они читаются, когда вы запускаете группировку, чтобы предложить и создать группы. Часть адреса после «?» или «#» модели не передаётся никогда. К окнам в режиме инкогнито у расширения нет доступа.</li>
+<li><b>Названия и адреса вкладок окна и имена его групп.</b> Они читаются, когда вы запускаете группировку, чтобы предложить и создать группы. Кроме того, когда вы открываете окошко расширения, полные адреса сравниваются на вашем компьютере, чтобы найти дубликаты вкладок; модель в этом не участвует. Часть адреса после «?» или «#» модели не передаётся никогда. К окнам в режиме инкогнито у расширения нет доступа.</li>
+<li><b>Имена групп, названия и адреса вкладок в них, во всех окнах, только если вы включили в настройках «Помнить закрытые группы (эксперимент)».</b> По умолчанию это выключено. Когда флажок включён, расширение записывает их всё время, пока группы открыты, а не только при запуске группировки, чтобы потом подсказать, какие вкладки подходят к закрытой группе. Часть адреса после «?» или «#» не записывается.</li>
 <li><b>Количество вкладок в окне.</b> Оно подсчитывается на вашем компьютере, чтобы показать на значке «+», когда вкладок накопилось много. Это можно отключить в настройках.</li>
 <li><b>Ваши настройки</b>, а если вы подключаете модель, то и адрес её сервера, API-ключ и указание, которое вы ввели.</li>
 <li><b>Язык браузера</b>, чтобы названия групп были на нём.</li>
@@ -84,6 +88,7 @@ a{color:light-dark(#4a3cc4,#b3aaff)}hr{border:0;border-top:1px solid light-dark(
 <ul>
 <li>названия и адреса вкладок окна, которые нужно разложить (без закреплённых);</li>
 <li>имена групп с названиями вкладок в них;</li>
+<li>если вы включили «Помнить закрытые группы», то и имена запомненных закрытых групп с названиями вкладок в них;</li>
 <li>ваше указание и язык, на котором нужно назвать группы;</li>
 <li>если вы просите предложить другие группы, то и прошлые варианты: названия групп и вкладок.</li>
 </ul>
@@ -99,12 +104,13 @@ a{color:light-dark(#4a3cc4,#b3aaff)}hr{border:0;border-top:1px solid light-dark(
 <h2>Где хранятся данные и как их удалить</h2>
 <ul>
 <li>Настройки хранятся в профиле браузера и не синхронизируются. API-ключи там зашифрованы.</li>
-<li>Предложенные группы и данные для отмены хранятся в памяти браузера, пока вы его не закроете.</li>
+<li>Запомненные группы хранятся в профиле браузера, в том числе после его закрытия, и не синхронизируются. Расширение их не шифрует. Хранится до 50 закрытых групп, в каждой до 20 вкладок. Группа, которую вы удалили в Chrome, тоже остаётся среди них: расширение не отличает её от закрытой. Если выключить «Помнить закрытые группы», они удалятся все, а крестик у подсказки о закрытой группе удаляет эту группу.</li>
+<li>Предложенные группы и данные для отмены, в том числе полные адреса дубликатов, которые вы закрыли через расширение, хранятся в памяти браузера, пока вы его не закроете.</li>
 <li>При удалении расширения всё это удаляется вместе со скачанной моделью.</li>
 </ul>
 
 <h2>Чего не происходит</h2>
-<p>Ваши данные не продаются, не используются для рекламы, оценки кредитоспособности и вообще ни для чего, кроме группировки вкладок. Разработчик их не видит.</p>
+<p>Ваши данные не продаются, не используются для рекламы, оценки кредитоспособности и вообще ни для чего, кроме группировки вкладок и поиска дубликатов среди них. Разработчик их не видит.</p>
 <p>Использование информации, полученной через API Google, соответствует <a href="https://developer.chrome.com/docs/webstore/program-policies/">правилам Chrome Web Store в отношении данных пользователей</a>, включая требования об ограниченном использовании (Limited Use).</p>
 
 <h2>Изменения и вопросы</h2>
